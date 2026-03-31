@@ -1,0 +1,29 @@
+# Python
+*.pyc
+__pycache__/
+*~
+*.log
+*.pot
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Database
+db.sqlite3
+local_settings.py  # or any other file you keep local secrets in
+
+# Media and Static files (if generated locally or on deployment)
+media/
+static/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE specific files (e.g. VS Code, PyCharm)
+.vscode/
+.idea/
